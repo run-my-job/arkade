@@ -1,18 +1,9 @@
 name: e2e-url-checker
 
-on:
-  schedule:
-    - cron: '0 0 * * *'
-  push:
-    branches:
-    - '*'
-  pull_request:
-    branches:
-    - '*'
-
+on: push
 jobs:
   build:
-    runs-on: ubuntu-latest
+    runs-on: puzl-ubuntu-latest
     steps:
       - uses: actions/checkout@master
         with:
